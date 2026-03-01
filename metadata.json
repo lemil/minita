@@ -1,0 +1,7 @@
+{
+  "name": "Minita",
+  "description": "A showcase of Google AI Studio capabilities focusing on Live Audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
